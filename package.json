@@ -2,7 +2,7 @@
   "name": "elm-cqrs",
   "version": "5.0.3",
   "description": "A CQRS library to support proper segregation of commands and queries on the type level.",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "engines": {
     "node": ">=26.0.0"
   },
