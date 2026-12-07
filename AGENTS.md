@@ -47,9 +47,8 @@ Every change must pass `pnpm lint` and `pnpm test` before it is complete.
 
 ## Standards
 
-The rules in this file and in the `.agents/` tree are authoritative for this
-repository. Change them deliberately, in those files, rather than working around
-them.
+The rules in this file and in `.agents/` are authoritative. Change them
+deliberately, in those files.
 
 ## Tooling
 
