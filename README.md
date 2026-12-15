@@ -9,11 +9,11 @@ command/query separation enforced at the type level.
 
 ## Features
 
-- `Cqrs.Command` for instructions that return no value, success or not
-- `Cqrs.Query` for requests that return a value or an error
+- `Cqrs.Command` for instructions that return no value, success or not.
+- `Cqrs.Query` for requests that return a value or an error.
 - Responses decode from a payload with an `error` key (failure) or a `data` key
-  (success). Commands ignore `data`
-- Pure Elm, no JavaScript interop
+  (success). Commands ignore `data`.
+- Pure Elm, no JavaScript interop.
 
 ## Installation
 
@@ -169,24 +169,24 @@ findUserQueryTask id =
 ## Repository layout
 
 ```
-./                      # repository root
-├── .agents/            # agent configuration (DotAgents protocol)
-├── .github/            # CI and CD workflows plus shared composite actions
-├── .idea/              # JetBrains IDE run configurations (tracked)
-├── review/             # elm-review project with the custom rule set
-├── src/                # exposed package source (Cqrs, Cqrs.Command, Cqrs.Query)
-├── tests/              # elm-test suites including the decoder examples
-├── .gitattributes      # git attributes
-├── .gitignore          # git ignore rules
-├── AGENTS.md           # agent-facing documentation
-├── biome.json          # Biome config
-├── CLAUDE.md           # symlink to AGENTS.md
-├── elm.json            # Elm manifest
-├── LICENSE             # BSD 3-Clause licence
-├── package.json        # pnpm manifest and scripts
-├── pnpm-lock.yaml      # pnpm lockfile
-├── pnpm-workspace.yaml # pnpm workspace settings
-└── README.md           # this file
+./                      # repository root.
+├── .agents/            # agent configuration (DotAgents protocol).
+├── .github/            # CI and CD workflows plus shared composite actions.
+├── .idea/              # JetBrains IDE run configurations (tracked).
+├── review/             # elm-review project with the custom rule set.
+├── src/                # exposed package source (Cqrs, Cqrs.Command, Cqrs.Query).
+├── tests/              # elm-test suites including the decoder examples.
+├── .gitattributes      # git attributes.
+├── .gitignore          # git ignore rules.
+├── AGENTS.md           # agent-facing documentation.
+├── biome.json          # Biome config.
+├── CLAUDE.md           # symlink to AGENTS.md.
+├── elm.json            # Elm manifest.
+├── LICENSE             # BSD 3-Clause licence.
+├── package.json        # pnpm manifest and scripts.
+├── pnpm-lock.yaml      # pnpm lockfile.
+├── pnpm-workspace.yaml # pnpm workspace settings.
+└── README.md           # this file.
 ```
 
 ## Development
