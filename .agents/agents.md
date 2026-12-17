@@ -1,5 +1,5 @@
 ---
-kind: agent-guidelines
+kind: agents
 ---
 
 # Agent Guidelines - elm-cqrs
