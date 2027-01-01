@@ -54,7 +54,7 @@
     "postinstall": "rm -rf elm-stuff && ELM_HOME=$(pwd)/elm-home elm-janitor-apply-patches --all --noconsole || echo 'patching failed (non-critical)'"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "elm-coverage": "^0.4.1",
     "elm-doc-preview": "^6.0.1",
     "elm-format": "^0.8.8",
